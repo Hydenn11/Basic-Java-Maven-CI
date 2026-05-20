@@ -11,6 +11,10 @@ public class Counter {
 	public void reset() {
 		count = 0;
 	}
+
+	public void incrementBy(int value){
+		count += value;
+	}
 	
 	public void increment() {
 		count++;
